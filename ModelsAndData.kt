@@ -3,6 +3,7 @@ package com.retro.notebook2000s
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.material.icons.rounded.*
+import androidx.compose.material.icons.Icons
 
 
 data class AppThemePalette(val id: String, val name: String, val bgColor: Color, val accentColor: Color, val lineColor: Color, val textColor: Color)
