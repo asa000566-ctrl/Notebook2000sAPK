@@ -2,9 +2,6 @@ package com.retro.notebook2000s
 
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontFamily
-import androidx.compose.material.icons.rounded.*
-import androidx.compose.material.icons.Icons
-
 
 data class AppThemePalette(val id: String, val name: String, val bgColor: Color, val accentColor: Color, val lineColor: Color, val textColor: Color)
 
@@ -54,4 +51,4 @@ object DailyContentBank {
     fun getForDayOfYear(dayOfYear: Int, monthDay: String): Triple<String, String, String> = Triple(quotes[dayOfYear % quotes.size], facts[(dayOfYear * 3 + 1) % facts.size], holidays[monthDay] ?: extraHolidays[dayOfYear % extraHolidays.size])
 }
 
-fun getAppFontFamily(fontIndex: Int): FontFamily = when (fontIndex) { 1 -> FontFamily.Cursive; 2 -> FontFamily.SansSerif; else -> FontFamily.Rounded }
+fun getAppFontFamily(fontIndex: Int): FontFamily = when (fontIndex) { 1 -> FontFamily.Cursive; 2 -> FontFamily.SansSerif; else -> FontFamily.Default }
